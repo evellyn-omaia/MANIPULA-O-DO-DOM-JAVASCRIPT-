@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="Atividade1">
+      <button id="btn1" onclick="Bomdia()">Clique Aqui</button>
+      <h2 id="mens">Olá, seja bem-vindo!</h1>
+    </div>
+
+<div id="Atividade2">
+
+    <input id="inp" type="text" placeholder="Informe seu nome">
+<button id="btn02" onclick="Mnome()">Mostrar Nome</button>
+
+<h2 id="mens2"> Olá, <span id="name">name</span> seja bem-vindo(a)!</h2>
+
+
+</div>
+
+<div id="Atividade3">
+
+    <input type="number"  id="inp2" placeholder="Informe um número">
+    <input type="number"  id="inp3" placeholder="Informe um número">
+    
+    <button onclick="Soma()">Somar</button>
+    <button onclick="sub()">Subtrair</button>
+<button onclick="Mult()">Multiplicar</button>
+<button onclick="div()">Dividir</button>
+
+    <h2 >Resultado: <span id="result">0</span></h2>
+   
+</div>
+
+<div id="Atividade4">
+
+    <button id="btn2" onclick="Contando()">Cliques! </button>
+    <h2>Contador: <span id="contador">0</span></h2>
+</div>
+
+<div id="Atividade5">
+
+    <h2 id="mensCor">Verde</h2>
+
+    <button id="btnV" onclick="Verm()">Vermelho</button>
+    <button id="btnA" onclick="Az()">Azul</button>
+</div>
+
+<div id="Atividade6">
+
+     <input id="inp4" type="text" placeholder="Informe sua idade">
+<button onclick="Midade()">Mostrar idade</button>
+
+<h2 id="mens3"> Sua idade é: <span id="age">age</span> anos</h2>
+
+</div>
+
+<div id="Atividade7">
+
+    <h2 id="texto">Texto Original</h2>
+    <button id="btn3" onclick="mudarTexto()" >Mudar Texto</button>
+</div>
+
+    <script>
+      function Bomdia() {
+        let mens = document.getElementById("mens");
+
+        if (mens.style.display !== "none") {
+          mens.style.display = "none";
+        } else {
+          mens.style.display = "block";
+        }
+      }
+
+      function Mnome(){
+        let name = document.getElementById("inp").value;
+        let mens2 = document.getElementById("mens2");
+
+        document.getElementById("name").innerText = name
+
+        if (mens2.style.display !== "none") {
+          mens2.style.display = "none";
+        } else {
+          mens2.style.display = "block";
+        }
+      }
+
+      function Soma(){
+let number1 = Number(document.getElementById("inp2").value)
+let number2 = Number(document.getElementById("inp3").value)
+
+let somando = number1 + number2;
+
+document.getElementById("result").textContent = somando
+      }
+
+      function sub(){
+let number1 = Number(document.getElementById("inp2").value)
+let number2 = Number(document.getElementById("inp3").value)
+
+let subt = number1 - number2;
+
+document.getElementById("result").textContent = subt
+        
+      }
+
+      function div(){
+        let number1 = Number(document.getElementById("inp2").value)
+let number2 = Number(document.getElementById("inp3").value)
+
+let divd = number1 / number2;
+
+document.getElementById("result").textContent = divd
+      }
+
+let cont = 0
+function Contando(){
+
+    document.getElementById("contador").textContent = cont++
+}
+
+function Verm(){
+let mensagem = document.getElementById("mensCor")
+    mensagem.style.color = 'red'
+
+}
+
+function Az(){
+    let mensagem = document.getElementById("mensCor")
+    mensagem.style.color = 'blue'
+}
+
+function Mult(){
+    let number1 = Number(document.getElementById("inp2").value)
+let number2 = Number(document.getElementById("inp3").value)
+
+let muult = number1 * number2;
+document.getElementById("result").textContent = muult
+}
+
+function Midade(){
+    let idade = document.getElementById("inp4").value;
+        let mens3 = document.getElementById("mens3");
+
+        document.getElementById("age").innerText = idade
+
+        if (mens3.style.display !== "none") {
+          mens3.style.display = "none";
+        } else {
+          mens3.style.display = "block";
+        }
+}
+
+function mudarTexto() {
+    document.getElementById("texto").textContent = "Texto 2";
+  }
+
+  
+
+
+    </script>
+  </body>
+</html>

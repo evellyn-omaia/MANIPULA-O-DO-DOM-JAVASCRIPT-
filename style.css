@@ -1,0 +1,98 @@
+#Atividade1{
+    margin: 20px;
+    width: 400px;
+    height: 100px;
+    background-color: aquamarine;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 30px;
+    margin: 30px;
+}
+
+#btn1{
+    border-radius: 40px;
+    font-size: 15px;
+    width: 100px;
+    height: 40px;
+    margin-right: 20px;
+}
+
+#Atividade2{
+    margin: 20px;
+    width: 400px;
+    height: 200px;
+    background-color: aquamarine;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 30px;
+}
+
+#inp{
+font-size: 15px;
+    width: 250px;
+    height: 20px;
+}
+
+#btn02{
+    margin: 18px;
+    border-radius: 40px;
+    font-size: 15px;
+    width: 200px;
+    height: 30px;
+    margin-right: 20px;
+}
+
+#Atividade3{
+       margin: 20px;
+    width: 400px;
+    height: 300px;
+    background-color: aquamarine;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 30px;
+}
+
+#inp2{
+font-size: 15px;
+    width: 250px;
+    height: 20px;
+    margin: 10px;
+}
+#inp3{
+font-size: 15px;
+    width: 250px;
+    margin: 10px;
+    height: 20px;
+}
+
+
+#btn02{
+    margin: 18px;
+    border-radius: 40px;
+    font-size: 15px;
+    width: 200px;
+    height: 30px;
+    margin-right: 20px;
+}
+
+#mens {
+  display: none;
+}
+
+#mens2{
+    display: none;
+}
+
+#mensCor{
+    color: black;
+    
+}
+
+#mens3{
+    display: none;
+}
